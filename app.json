@@ -1,7 +1,7 @@
 {
   "id": "chatgpt-dots",
   "name": "ChatGPT Dots 관제",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "ChatGPT Dots 실시간 대화, 파일 첨부, @ Hub 세션 양방향 전달, 좌/우 확장 상태·자동화(MCP) 패널 및 설치·MCP 3종 연동을 한 화면에서 관리합니다.",
   "usage": "계정을 선택하면 Dot과 대화가 자동으로 열립니다. 상단 [상태 · 자동화]로 요금제 남은 사용 가능량·연결 PC·자동화·스레드를 좌/우 사이드로 펼쳐볼 수 있으며, 세션 상단바 [● Dot]·/dot·Ctrl+K·ccd dot으로도 바로 지시할 수 있습니다.",
   "type": "url",
