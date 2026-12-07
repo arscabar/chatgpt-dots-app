@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.2.0
+- 피클(Pickle)형 세션 제어 도입: `off / ask / on` 실행 모드, 명시적 세션 공유(`share`/`unshare`), 대기 승인 요청(`D1` 허용/거절) UI 및 `ccd dot sessions|share|allow|deny` CLI 지원
+- 1회 연동 지침(`연동 지침 복사` / `1회 지침 전송`) 분리 및 `@세션` 최초 1회 컨텍스트 전달 + 후속 간결 전달 최적화
+
 ## v1.1.2
 - Hub Astryx 라이트/다크 테마 자동 동기화(`?theme=` 및 실시간 `postMessage`) 및 얇은 커스텀 스크롤바 통일
 - Hub 전용 전체 화면 뷰에서 바깥 이중 스크롤바 제거 및 세션 양방향 답장 릴레이(`ccd dot ask --session`) 지원
