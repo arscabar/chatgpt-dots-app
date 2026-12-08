@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.1
+
+- CCD 앱스토어 카탈로그 등록과 분류를 정리했습니다.
+- 내장 Dots 화면, CLI 및 계정 연결 설정 경로를 README에 안내합니다.
+
 ## v1.2.0
 - 피클(Pickle)형 세션 제어 도입: `off / ask / on` 실행 모드, 명시적 세션 공유(`share`/`unshare`), 대기 승인 요청(`D1` 허용/거절) UI 및 `ccd dot sessions|share|allow|deny` CLI 지원
 - 1회 연동 지침(`연동 지침 복사` / `1회 지침 전송`) 분리 및 `@세션` 최초 1회 컨텍스트 전달 + 후속 간결 전달 최적화
